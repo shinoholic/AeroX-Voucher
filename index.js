@@ -2,7 +2,7 @@
  * Open Sourced by AeroX Development
  * Discord: https://discord.gg/aerox
  * Made from original source bot of FraudAlert
- * Modified by itsfizys
+ * Modified by shinoholic
  */
 
 const { Client, GatewayIntentBits, Collection, EmbedBuilder, Events, ButtonBuilder, ActionRowBuilder, ButtonStyle, REST, Routes } = require('discord.js');
@@ -697,5 +697,5 @@ AeroX Voucher reserves the right to update and modify these policies at any time
  * Open Sourced by AeroX Development
  * Discord: https://discord.gg/aerox
  * Made from original source bot of FraudAlert
- * Modified by itsfizys
+ * Modified by shinoholic
  */

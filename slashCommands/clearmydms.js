@@ -2,7 +2,7 @@
  * Open Sourced by AeroX Development
  * Discord: https://discord.gg/aerox
  * Made from original source bot of FraudAlert
- * Modified by itsfizys
+ * Modified by shinoholic
  */
 
 const { SlashCommandBuilder } = require('@discordjs/builders');
@@ -24,5 +24,5 @@ module.exports = {
  * Open Sourced by AeroX Development
  * Discord: https://discord.gg/aerox
  * Made from original source bot of FraudAlert
- * Modified by itsfizys
+ * Modified by shinoholic
  */

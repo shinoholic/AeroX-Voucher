@@ -2,7 +2,7 @@
  * Open Sourced by AeroX Development
  * Discord: https://discord.gg/aerox
  * Made from original source bot of FraudAlert
- * Modified by itsfizys
+ * Modified by shinoholic
  */
 
 const fs = require('fs');
@@ -36,5 +36,5 @@ module.exports = (client) => {
  * Open Sourced by AeroX Development
  * Discord: https://discord.gg/aerox
  * Made from original source bot of FraudAlert
- * Modified by itsfizys
+ * Modified by shinoholic
  */
